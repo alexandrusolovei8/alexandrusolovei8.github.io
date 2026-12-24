@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal site of Alexandru Solovei Popa, Computer Engineering student and full-stack / AI software engineer: five
+Personal site of Alexandru Solovei Popa, M.Sc. Computer Science and Technology student and full-stack / AI software engineer: five
 projects with interactive previews and a case study each, plus work experience, studies and languages. In English and
 Spanish, light and dark. Static, with no backend, cookies or tracking.
 

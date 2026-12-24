@@ -37,21 +37,21 @@ export const profile = {
   cv: null as Text | null,
 
   availability: {
-    en: 'Cantabria, Spain · Open to international opportunities',
-    es: 'Cantabria, España · Abierto a oportunidades internacionales',
+    en: 'Spain × China · Open to international opportunities',
+    es: 'España × China · Abierto a oportunidades internacionales',
   } satisfies Text,
 
   role: {
-    en: 'Computer Engineering Student & Full-Stack / AI Software Engineer',
-    es: 'Estudiante de Ingeniería Informática e Ingeniero Full-Stack / IA',
+    en: 'M.Sc. Computer Science Student & Full-Stack / AI Software Engineer',
+    es: 'Estudiante de máster en Informática e ingeniero Full-Stack / IA',
   } satisfies Text,
   positioning: {
     en: 'shipping local-first tools & human-centered ML systems',
     es: 'creo herramientas local-first y sistemas de ML centrados en las personas',
   } satisfies Text,
   narrative: {
-    en: 'I study at Universidad de Cantabria, spent an Erasmus+ year in Sweden and interned at SEIDOR. I build the tools I need and hold them to the standards of machine learning work: measured, tested and explainable.',
-    es: 'Estudio en la Universidad de Cantabria, pasé un año Erasmus+ en Suecia e hice prácticas en SEIDOR. Construyo las herramientas que necesito y les exijo lo mismo que a un sistema de machine learning: que se midan, se prueben y se puedan explicar.',
+    en: 'I am taking an M.Sc. in Computer Science and Technology at Beihang University’s Hangzhou Campus, in a programme with UPV, after a Computer Engineering degree in Cantabria, an Erasmus+ year in Sweden and an internship at SEIDOR. I build the tools I need and hold them to the standards of machine learning work: measured, tested and explainable.',
+    es: 'Curso un máster en Informática y Tecnología en el campus de Hangzhou de la Universidad de Beihang, en un programa con la UPV, tras el grado en Ingeniería Informática en Cantabria, un año Erasmus+ en Suecia y unas prácticas en SEIDOR. Construyo las herramientas que necesito y les exijo lo mismo que a un sistema de machine learning: que se midan, se prueben y se puedan explicar.',
   } satisfies Text,
 
   proof: [
@@ -800,6 +800,29 @@ export const research: ResearchItem[] = [
 
 export const journey: JourneyEntry[] = [
   {
+    period: { en: '2026 – Present', es: '2026 – actualidad' },
+    place: { en: 'Hangzhou, China', es: 'Hangzhou, China' },
+    title: { en: 'M.Sc. in Computer Science and Technology', es: 'Máster en Informática y Tecnología' },
+    institution: {
+      en: 'Beihang University, Hangzhou Campus · Universitat Politècnica de València (UPV) programme',
+      es: 'Universidad de Beihang, campus de Hangzhou · programa de la Universitat Politècnica de València (UPV)',
+    },
+    highlights: [
+      {
+        en: 'International Spain × China postgraduate programme, with a focus on computer science and AI/ML systems.',
+        es: 'Programa de posgrado internacional España × China, centrado en informática y sistemas de IA/ML.',
+      },
+      {
+        en: 'Cross-cultural engineering in an international setting, building on a year of studies in Sweden.',
+        es: 'Ingeniería intercultural en un entorno internacional, después de un curso de estudios en Suecia.',
+      },
+      {
+        en: 'Close to my own projects: Hanzi SRS for studying Mandarin, and Life Dashboard for spending across currencies, Alipay and WeChat Pay.',
+        es: 'Conecta con mis proyectos: Hanzi SRS para estudiar mandarín y Life Dashboard para los gastos en varias monedas, Alipay y WeChat Pay.',
+      },
+    ],
+  },
+  {
     period: { en: 'Oct 2025 – Mar 2026 (6 months)', es: 'oct. 2025 – mar. 2026 (6 meses)' },
     place: { en: 'Bilbao, Spain', es: 'Bilbao, España' },
     title: { en: 'Full-Stack Developer Intern', es: 'Desarrollador full-stack en prácticas' },
@@ -820,23 +843,19 @@ export const journey: JourneyEntry[] = [
     ],
   },
   {
-    period: { en: 'Sep 2022 – Present', es: 'sept. 2022 – actualidad' },
+    period: same('2022 – 2026'),
     place: { en: 'Santander, Spain', es: 'Santander, España' },
     title: { en: 'B.Sc. in Computer Engineering', es: 'Grado en Ingeniería Informática' },
     institution: same('Universidad de Cantabria'),
     grade: { en: 'GPA 8.46 / 10', es: 'Nota media 8,46 / 10' },
     highlights: [
       {
-        en: 'Built an AutoML platform that adapts its explanations to each user. It grew into HCAI AutoML.',
-        es: 'Creé una plataforma AutoML que adapta sus explicaciones a cada usuario. Es el origen de HCAI AutoML.',
+        en: 'Bachelor’s thesis on human-centered AutoML, with explanations that adapt to each user. It grew into HCAI AutoML.',
+        es: 'Trabajo de fin de grado sobre AutoML centrado en las personas, con explicaciones que se adaptan a cada usuario. Es el origen de HCAI AutoML.',
       },
       {
         en: 'Designed and implemented a compiler, and architected relational databases in PostgreSQL.',
         es: 'Diseñé e implementé un compilador, además de la arquitectura de bases de datos relacionales en PostgreSQL.',
-      },
-      {
-        en: 'Preparing for a Master’s degree in AI / Computer Science.',
-        es: 'Me preparo para un máster en IA / Informática.',
       },
     ],
   },
@@ -853,18 +872,6 @@ export const journey: JourneyEntry[] = [
       {
         en: 'Joined multicultural engineering teams and adapted quickly to international ways of working.',
         es: 'Me integré en equipos de ingeniería multiculturales y me adapté rápido a formas de trabajo internacionales.',
-      },
-    ],
-  },
-  {
-    place: { en: 'Laredo, Spain', es: 'Laredo, España' },
-    title: { en: 'Science Baccalaureate', es: 'Bachillerato de Ciencias' },
-    institution: same('IES Fuente Fresnedo'),
-    grade: { en: 'GPA 9.88 / 10', es: 'Nota media 9,88 / 10' },
-    highlights: [
-      {
-        en: 'Graduated with honors in the scientific-technological track.',
-        es: 'Graduado con honores en la modalidad científico-tecnológica.',
       },
     ],
   },
@@ -947,8 +954,8 @@ export const ui = {
   viewRepository: { en: 'View repository', es: 'Ver repositorio' },
   journeyTitle: { en: 'Journey', es: 'Trayectoria' },
   journeyIntro: {
-    en: 'An internship on enterprise systems, a degree in Cantabria and a full year in Sweden.',
-    es: 'Prácticas en sistemas empresariales, un grado en Cantabria y un curso completo en Suecia.',
+    en: 'A master’s in China, an internship on enterprise systems, a degree in Cantabria and a full year in Sweden.',
+    es: 'Un máster en China, prácticas en sistemas empresariales, un grado en Cantabria y un curso completo en Suecia.',
   },
   languagesTitle: { en: 'Languages', es: 'Idiomas' },
   languagesNote: {
