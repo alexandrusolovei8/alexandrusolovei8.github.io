@@ -11,14 +11,13 @@ Spanish, light and dark. Static, with no backend, cookies or tracking.
 All the text, links and projects are in **[`src/data/profile.ts`](src/data/profile.ts)**, in English and Spanish. You
 never need to touch a component.
 
-### Add the CV
+### Update the CV
 
-The CV buttons currently open an email that asks for it. To offer a download instead:
+The CV buttons download `public/Alexandru-Solovei-CV-EN.pdf` or `public/Alexandru-Solovei-CV-ES.pdf`, depending on the
+language. To update them, replace the two files and keep their names. Use only the **public version**, without ID number
+(DNI), phone, date of birth or street address.
 
-1. Make a **public version** of the CV, without ID number (DNI), phone, date of birth or street address.
-2. Save it as `public/Alexandru-Solovei-CV.pdf`.
-3. In `src/data/profile.ts`, set `cv` to
-   `{ en: './Alexandru-Solovei-CV.pdf', es: './Alexandru-Solovei-CV.pdf' }`. The two paths can be different files.
+The paths are in `cv` in `src/data/profile.ts`. If you set it to `null`, the buttons open an email that asks for the CV.
 
 Everything in `public/` goes online. `npm test` fails if there is a PDF there that no button links to.
 
@@ -43,8 +42,8 @@ npm run dev
 
 `dist/` uses relative URLs, so the same build works on a domain or in a subfolder.
 
-- **GitHub Pages:** in *Settings > Pages*, set the source to *GitHub Actions*. Then run **Deploy to GitHub Pages** from
-  the *Actions* tab. It sets `VITE_SITE_URL` by itself.
+- **GitHub Pages:** in *Settings > Pages*, set the source to *GitHub Actions*. Every push to `main` then deploys the
+  site. You can also run **Deploy to GitHub Pages** from the *Actions* tab. It sets `VITE_SITE_URL` by itself.
 - **Vercel or Cloudflare Pages:** import the repository. Build command `npm run build`, output directory `dist`. Set
   `VITE_SITE_URL` to the final address; only the social preview image uses it.
 

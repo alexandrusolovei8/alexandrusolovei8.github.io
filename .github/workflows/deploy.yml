@@ -1,8 +1,10 @@
 name: Deploy to GitHub Pages
 
-# Manual on purpose: run it from the Actions tab when the content is ready.
+# Runs on every push to main, or by hand from the Actions tab.
 # Before the first run: Settings > Pages > Source > GitHub Actions.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

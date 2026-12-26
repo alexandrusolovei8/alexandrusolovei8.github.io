@@ -26,15 +26,13 @@ export const profile = {
   monogram: 'AS',
   github: GITHUB,
   email: 'alexandrusolovei8@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/alexandru-solovei-3ba850400',
+  linkedin: 'https://www.linkedin.com/in/alexandru-solovei-popa-3ba850400',
 
   /**
-   * The CV files in public/, for example
-   * { en: './Alexandru-Solovei-CV.pdf', es: './Alexandru-Solovei-CV.pdf' }.
-   * While this is null, the CV buttons open an email that asks for it.
+   * The CV files in public/. If this is null, the CV buttons open an email that asks for it.
    * Only publish a version without ID number, phone, date of birth or address.
    */
-  cv: null as Text | null,
+  cv: { en: './Alexandru-Solovei-CV-EN.pdf', es: './Alexandru-Solovei-CV-ES.pdf' } as Text | null,
 
   availability: {
     en: 'Spain × China · Open to international opportunities',
@@ -64,7 +62,7 @@ export const profile = {
       },
     },
     {
-      value: { en: '1,800+', es: '1.800+' },
+      value: { en: '2,400+', es: '2.400+' },
       label: { en: 'automated tests', es: 'tests automatizados' },
       detail: {
         en: 'Unit, property-based and end-to-end, across the five repos',
