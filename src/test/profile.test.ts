@@ -116,7 +116,7 @@ describe('journey and skills', () => {
   it('lists higher education and work, newest first, starting with the master’s', () => {
     expect(journey.map(({ title }) => title.en)).toEqual([
       'M.Sc. in Computer Science and Technology',
-      'Full-Stack Developer Intern',
+      'Frontend Developer Intern (Angular)',
       'B.Sc. in Computer Engineering',
       'Erasmus+ Exchange, Computer Science',
     ])

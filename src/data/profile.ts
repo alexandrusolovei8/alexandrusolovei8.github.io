@@ -798,7 +798,7 @@ export const research: ResearchItem[] = [
 
 export const journey: JourneyEntry[] = [
   {
-    period: { en: '2026 – Present', es: '2026 – actualidad' },
+    period: { en: '2026 – 2027 (Expected)', es: '2026 – 2027 (previsto)' },
     place: { en: 'Hangzhou, China', es: 'Hangzhou, China' },
     title: { en: 'M.Sc. in Computer Science and Technology', es: 'Máster en Informática y Tecnología' },
     institution: {
@@ -823,20 +823,23 @@ export const journey: JourneyEntry[] = [
   {
     period: { en: 'Oct 2025 – Mar 2026 (6 months)', es: 'oct. 2025 – mar. 2026 (6 meses)' },
     place: { en: 'Bilbao, Spain', es: 'Bilbao, España' },
-    title: { en: 'Full-Stack Developer Intern', es: 'Desarrollador full-stack en prácticas' },
-    institution: same('SEIDOR (Navarra Tecnología de Software)'),
+    title: { en: 'Frontend Developer Intern (Angular)', es: 'Desarrollador Frontend en prácticas (Angular)' },
+    institution: {
+      en: 'Deusto SEIDOR · Public sector (Q2 division)',
+      es: 'Deusto SEIDOR · Sector público (división Q2)',
+    },
     highlights: [
       {
-        en: 'Contributed to end-to-end development for MUFACE, the Spanish civil servants’ mutual fund.',
-        es: 'Participé en el desarrollo de principio a fin para MUFACE, la mutualidad de los funcionarios civiles del Estado.',
+        en: 'Built frontend modules for the healthcare claims portal of MUFACE, Spain’s mutual fund for civil servants, with Angular, TypeScript, RxJS, Angular Material, SCSS and the client’s private UI library.',
+        es: 'Desarrollé módulos frontend del portal de reclamaciones sanitarias de MUFACE, la mutualidad de funcionarios, con Angular, TypeScript, RxJS, Angular Material, SCSS y la librería de UI privada del cliente.',
       },
       {
-        en: 'Worked on backend, web and mobile features for major clients in Edge Technology Services.',
-        es: 'Trabajé en desarrollos backend, web y móviles para grandes clientes (Edge Technology Services).',
+        en: 'Implemented dynamic forms with sync and async validation, document attachments, paginated and filterable case-tracking tables and a notifications center, integrated with REST APIs (HttpClient).',
+        es: 'Implementé formularios dinámicos con validación síncrona y asíncrona, adjuntos, tablas de expedientes con paginación y filtros y un centro de notificaciones, integrados con APIs REST (HttpClient).',
       },
       {
-        en: 'Fixed defects and extended existing client systems, coordinating with other departments to meet deadlines.',
-        es: 'Corregí incidencias y amplié sistemas existentes, en coordinación con otros departamentos.',
+        en: 'Worked in Scrum sprints (Azure DevOps, SVN) with daily stand-ups, planning and refinement, following the client’s strict style guide with a focus on accessibility.',
+        es: 'Trabajé en Scrum con Azure DevOps y SVN, con reuniones diarias, planificación y refinamiento, siguiendo la guía de estilo del cliente y cuidando la accesibilidad.',
       },
     ],
   },
@@ -897,7 +900,7 @@ export const skills: SkillColumn[] = [
   },
   {
     title: { en: 'Full-Stack Web', es: 'Web full-stack' },
-    items: ['TypeScript', 'React 19', 'Next.js 16', 'Angular 21', 'FastAPI', 'Fastify', 'PostgreSQL', { en: 'Supabase with RLS', es: 'Supabase con RLS' }],
+    items: ['TypeScript', 'React 19', 'Next.js 16', 'Angular 21', 'RxJS', 'Angular Material', 'SCSS', 'FastAPI', 'Fastify', 'PostgreSQL', { en: 'Supabase with RLS', es: 'Supabase con RLS' }],
   },
   {
     title: { en: 'Local-First & Cross-Platform', es: 'Local-first y multiplataforma' },
@@ -905,7 +908,7 @@ export const skills: SkillColumn[] = [
   },
   {
     title: { en: 'Quality, DevOps & MCP', es: 'Calidad, DevOps y MCP' },
-    items: [{ en: 'Vitest and pytest', es: 'Vitest y pytest' }, { en: 'Property-based tests', es: 'Tests de propiedades' }, { en: 'Playwright and axe', es: 'Playwright y axe' }, 'GitHub Actions', 'Docker', 'AWS Amplify', { en: 'MCP servers', es: 'Servidores MCP' }, { en: 'Claude Code workflows', es: 'Flujos con Claude Code' }],
+    items: [{ en: 'Vitest and pytest', es: 'Vitest y pytest' }, { en: 'Property-based tests', es: 'Tests de propiedades' }, { en: 'Playwright and axe', es: 'Playwright y axe' }, 'GitHub Actions', 'Docker', 'AWS Amplify', 'Azure DevOps', 'Agile / Scrum', { en: 'MCP servers', es: 'Servidores MCP' }, { en: 'Claude Code workflows', es: 'Flujos con Claude Code' }],
   },
 ]
 
@@ -952,8 +955,8 @@ export const ui = {
   viewRepository: { en: 'View repository', es: 'Ver repositorio' },
   journeyTitle: { en: 'Journey', es: 'Trayectoria' },
   journeyIntro: {
-    en: 'A master’s in China, an internship on enterprise systems, a degree in Cantabria and a full year in Sweden.',
-    es: 'Un máster en China, prácticas en sistemas empresariales, un grado en Cantabria y un curso completo en Suecia.',
+    en: 'A master’s in China, a frontend internship in the public sector, a degree in Cantabria and a full year in Sweden.',
+    es: 'Un máster en China, prácticas de frontend para el sector público, un grado en Cantabria y un curso completo en Suecia.',
   },
   languagesTitle: { en: 'Languages', es: 'Idiomas' },
   languagesNote: {
