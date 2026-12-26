@@ -831,12 +831,12 @@ export const journey: JourneyEntry[] = [
         es: 'Participé en el desarrollo de principio a fin para MUFACE, la mutualidad de los funcionarios civiles del Estado.',
       },
       {
-        en: 'Worked on enterprise web, mobile and backend systems, both on-premise and in the cloud (AWS, Azure and GCP).',
-        es: 'Trabajé en sistemas empresariales web, móviles y de backend, tanto on-premise como en la nube (AWS, Azure y GCP).',
+        en: 'Worked on backend, web and mobile features for major clients in Edge Technology Services.',
+        es: 'Trabajé en desarrollos backend, web y móviles para grandes clientes (Edge Technology Services).',
       },
       {
-        en: 'Handled corrective and evolutionary maintenance, coordinating with other departments and delivering under pressure.',
-        es: 'Me encargué de mantenimiento correctivo y evolutivo, en coordinación con otros departamentos y con entregas bajo presión.',
+        en: 'Fixed defects and extended existing client systems, coordinating with other departments to meet deadlines.',
+        es: 'Corregí incidencias y amplié sistemas existentes, en coordinación con otros departamentos.',
       },
     ],
   },
@@ -905,7 +905,7 @@ export const skills: SkillColumn[] = [
   },
   {
     title: { en: 'Quality, DevOps & MCP', es: 'Calidad, DevOps y MCP' },
-    items: [{ en: 'Vitest and pytest', es: 'Vitest y pytest' }, { en: 'Property-based tests', es: 'Tests de propiedades' }, { en: 'Playwright and axe', es: 'Playwright y axe' }, 'GitHub Actions', 'Docker', { en: 'AWS, Azure and GCP', es: 'AWS, Azure y GCP' }, { en: 'MCP servers', es: 'Servidores MCP' }, { en: 'Claude Code workflows', es: 'Flujos con Claude Code' }],
+    items: [{ en: 'Vitest and pytest', es: 'Vitest y pytest' }, { en: 'Property-based tests', es: 'Tests de propiedades' }, { en: 'Playwright and axe', es: 'Playwright y axe' }, 'GitHub Actions', 'Docker', 'AWS Amplify', { en: 'MCP servers', es: 'Servidores MCP' }, { en: 'Claude Code workflows', es: 'Flujos con Claude Code' }],
   },
 ]
 
